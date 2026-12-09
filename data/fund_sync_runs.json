@@ -1,5 +1,12 @@
 [
   {
+    "started_at": "2026-12-09T02:07:17.504619+00:00",
+    "status": "running",
+    "funds_updated": 0,
+    "error_count": 0,
+    "id": 1796782037504
+  },
+  {
     "started_at": "2026-12-08T19:07:10.333137+00:00",
     "status": "running",
     "funds_updated": 0,
@@ -341,12 +348,5 @@
     "funds_updated": 0,
     "error_count": 0,
     "id": 1794581756944
-  },
-  {
-    "started_at": "2026-11-12T22:26:35.477668+00:00",
-    "status": "running",
-    "funds_updated": 0,
-    "error_count": 0,
-    "id": 1794522395477
   }
 ]
