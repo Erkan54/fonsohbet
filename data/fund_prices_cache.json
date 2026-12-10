@@ -12844,6 +12844,14 @@
     "portfolio_size": 4363535004.01
   },
   {
+    "fund_code": "ARL",
+    "date": "2026-12-10",
+    "price": "18.184466",
+    "shares_outstanding": 241710516.0,
+    "investor_count": 7697,
+    "portfolio_size": 4395376702.7
+  },
+  {
     "fund_code": "AVT",
     "date": "2025-09-11",
     "price": "158.360431"
@@ -23854,10 +23862,10 @@
   {
     "fund_code": "DMG",
     "date": "2026-12-10",
-    "price": "5.182047",
+    "price": "5.181283",
     "shares_outstanding": 398725058.0,
     "investor_count": 13202,
-    "portfolio_size": 2066212077.78
+    "portfolio_size": 2065907489.71
   },
   {
     "fund_code": "EP1",
@@ -35739,6 +35747,14 @@
     "portfolio_size": 1602144779.09
   },
   {
+    "fund_code": "GBV",
+    "date": "2026-12-10",
+    "price": "11.696346",
+    "shares_outstanding": 138530019.0,
+    "investor_count": 18455,
+    "portfolio_size": 1620295090.85
+  },
+  {
     "fund_code": "GGK",
     "date": "2025-09-11",
     "price": "10.362426"
@@ -41237,6 +41253,14 @@
     "shares_outstanding": 429965181.0,
     "investor_count": 17647,
     "portfolio_size": 2445258615.0
+  },
+  {
+    "fund_code": "GMC",
+    "date": "2026-12-10",
+    "price": "5.711795",
+    "shares_outstanding": 429770037.0,
+    "investor_count": 17634,
+    "portfolio_size": 2454758197.32
   },
   {
     "fund_code": "GPN",
@@ -50311,6 +50335,14 @@
     "portfolio_size": 8675179567.51
   },
   {
+    "fund_code": "GTZ",
+    "date": "2026-12-10",
+    "price": "8.721968",
+    "shares_outstanding": 996129731.0,
+    "investor_count": 54633,
+    "portfolio_size": 8688211228.94
+  },
+  {
     "fund_code": "GUB",
     "date": "2025-09-11",
     "price": "1.79483"
@@ -55811,6 +55843,14 @@
     "portfolio_size": 4532808809.07
   },
   {
+    "fund_code": "GUM",
+    "date": "2026-12-10",
+    "price": "9.372136",
+    "shares_outstanding": 483148472.0,
+    "investor_count": 47307,
+    "portfolio_size": 4528133409.82
+  },
+  {
     "fund_code": "GZP",
     "date": "2025-09-11",
     "price": "5.594025"
@@ -57637,6 +57677,14 @@
     "shares_outstanding": 432315132.0,
     "investor_count": 8728,
     "portfolio_size": 3352544025.18
+  },
+  {
+    "fund_code": "GZP",
+    "date": "2026-12-10",
+    "price": "7.766289",
+    "shares_outstanding": 431200685.0,
+    "investor_count": 8702,
+    "portfolio_size": 3348829314.09
   },
   {
     "fund_code": "HBF",
@@ -98455,10 +98503,10 @@
   {
     "fund_code": "OJT",
     "date": "2026-12-10",
-    "price": "11.492721",
+    "price": "11.503371",
     "shares_outstanding": 269095834.0,
     "investor_count": 9351,
-    "portfolio_size": 3092643465.65
+    "portfolio_size": 3095509119.52
   },
   {
     "fund_code": "OTJ",
@@ -100291,10 +100339,10 @@
   {
     "fund_code": "OTJ",
     "date": "2026-12-10",
-    "price": "5.981078",
+    "price": "5.981292",
     "shares_outstanding": 391282244.0,
     "investor_count": 17528,
-    "portfolio_size": 2340289434.45
+    "portfolio_size": 2340373163.8
   },
   {
     "fund_code": "PPK",
@@ -107631,6 +107679,14 @@
     "shares_outstanding": 513590654.0,
     "investor_count": 2244,
     "portfolio_size": 2554394018.67
+  },
+  {
+    "fund_code": "TCF",
+    "date": "2026-12-10",
+    "price": "4.978408",
+    "shares_outstanding": 512419217.0,
+    "investor_count": 2236,
+    "portfolio_size": 2551031682.17
   },
   {
     "fund_code": "TE4",
@@ -126907,6 +126963,14 @@
     "shares_outstanding": 374462072.0,
     "investor_count": 9904,
     "portfolio_size": 3967868538.66
+  },
+  {
+    "fund_code": "TPC",
+    "date": "2026-12-10",
+    "price": "10.601168",
+    "shares_outstanding": 373976337.0,
+    "investor_count": 9888,
+    "portfolio_size": 3964586111.89
   },
   {
     "fund_code": "TRJ",
@@ -147218,6 +147282,14 @@
     "portfolio_size": 4606345401.25
   },
   {
+    "fund_code": "YAC",
+    "date": "2026-12-10",
+    "price": "13.985863",
+    "shares_outstanding": 328997198.0,
+    "investor_count": 9102,
+    "portfolio_size": 4601309580.71
+  },
+  {
     "fund_code": "YAK",
     "date": "2025-09-11",
     "price": "3.793701"
@@ -161898,6 +161970,14 @@
     "portfolio_size": 4767233448.33
   },
   {
+    "fund_code": "YPV",
+    "date": "2026-12-10",
+    "price": "7.254716",
+    "shares_outstanding": 659010453.0,
+    "investor_count": 3090,
+    "portfolio_size": 4780933800.76
+  },
+  {
     "fund_code": "YZG",
     "date": "2025-09-11",
     "price": "7.501937"
@@ -163724,6 +163804,14 @@
     "shares_outstanding": 749119632.0,
     "investor_count": 53032,
     "portfolio_size": 7274467300.8
+  },
+  {
+    "fund_code": "YZG",
+    "date": "2026-12-10",
+    "price": "9.742546",
+    "shares_outstanding": 748082149.0,
+    "investor_count": 52950,
+    "portfolio_size": 7288224574.8
   },
   {
     "fund_code": "ZBB",
@@ -172900,10 +172988,10 @@
   {
     "fund_code": "ZPC",
     "date": "2026-12-10",
-    "price": "16.963116",
+    "price": "16.963193",
     "shares_outstanding": 163020112.0,
     "investor_count": 2467,
-    "portfolio_size": 2765329108.28
+    "portfolio_size": 2765341579.15
   },
   {
     "fund_code": "ZPK",
