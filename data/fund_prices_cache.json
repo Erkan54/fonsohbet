@@ -24278,10 +24278,10 @@
   {
     "fund_code": "DMG",
     "date": "2026-12-16",
-    "price": "4.892057",
+    "price": "4.891391",
     "shares_outstanding": 397338855.0,
     "investor_count": 13150,
-    "portfolio_size": 1943804224.75
+    "portfolio_size": 1943539673.69
   },
   {
     "fund_code": "EP1",
@@ -41989,6 +41989,14 @@
     "shares_outstanding": 429922821.0,
     "investor_count": 17585,
     "portfolio_size": 2307832104.86
+  },
+  {
+    "fund_code": "GMC",
+    "date": "2026-12-16",
+    "price": "5.353023",
+    "shares_outstanding": 429655557.0,
+    "investor_count": 17570,
+    "portfolio_size": 2299956274.76
   },
   {
     "fund_code": "GPN",
@@ -100255,10 +100263,10 @@
   {
     "fund_code": "OJT",
     "date": "2026-12-16",
-    "price": "11.265863",
+    "price": "11.262332",
     "shares_outstanding": 268914038.0,
     "investor_count": 9297,
-    "portfolio_size": 3029548788.59
+    "portfolio_size": 3028599102.7
   },
   {
     "fund_code": "OTJ",
@@ -109591,6 +109599,14 @@
     "shares_outstanding": 508826127.0,
     "investor_count": 2225,
     "portfolio_size": 2543922010.9
+  },
+  {
+    "fund_code": "TCF",
+    "date": "2026-12-16",
+    "price": "5.004422",
+    "shares_outstanding": 508290397.0,
+    "investor_count": 2223,
+    "portfolio_size": 2543699620.23
   },
   {
     "fund_code": "TE4",
@@ -129155,6 +129171,14 @@
     "shares_outstanding": 372493217.0,
     "investor_count": 9850,
     "portfolio_size": 3787778460.49
+  },
+  {
+    "fund_code": "TPC",
+    "date": "2026-12-16",
+    "price": "10.17298",
+    "shares_outstanding": 372077778.0,
+    "investor_count": 9847,
+    "portfolio_size": 3785139859.85
   },
   {
     "fund_code": "TRJ",
